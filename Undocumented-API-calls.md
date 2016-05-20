@@ -1,7 +1,7 @@
 DMAIL
 -----
 
-### dmail/inbox.xml
+### dmail/inbox
 
 Login required: yes
 Is Post: no
@@ -11,7 +11,7 @@ Shows all messages related to your account (if you choose to copy out-going mess
 FAVORITES
 -----
 
-### favorites/create.json
+### favorites/create
 
 Login required: yes
 Is Post: yes
@@ -20,7 +20,7 @@ Parameter:
 
 Add the post with this id to your favorites
 
-### favorites/destroy.json
+### favorites/destroy
 
 Login required: yes
 Is Post: yes
