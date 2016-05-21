@@ -29,4 +29,4 @@ Is Post: yes
 Parameter:
 * id - The id of the post
 
-Remove a post from your favourites
+Remove a post from your favorites
