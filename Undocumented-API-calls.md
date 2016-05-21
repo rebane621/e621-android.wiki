@@ -11,7 +11,7 @@ Shows all messages related to your account (if you choose to copy out-going mess
 FAVORITES
 -----
 
-Workaround to check if a post was favourited: Call `post/index?tags=id:$POSTID$&fav:$USERNAME$` then, from the `posts` tag, get the `count`-value.
+Workaround to check if a post was favourited: Call `post/index?tags=id:$POSTID$%20fav:$USERNAME$` then, from the `posts` tag, get the `count`-value.
 
 ### favorite/create
 
