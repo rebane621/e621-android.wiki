@@ -2,7 +2,7 @@
 
 Forum: 10%
 
-DMail: 25%
+DMail: 100%
 
 Blips: 0%
 
@@ -10,4 +10,4 @@ Pools: 0%
 
 Sets: 0%
 
-Post view: 70%
+Post view: 90% Anything left?
