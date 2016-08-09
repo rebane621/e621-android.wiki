@@ -34,6 +34,42 @@ Hides DMail from your inbox
 
 Unhides DMail from your inbox
 
+### dmail/create
+
+| Information  |   |
+|---|---|
+|Login required  |yes |
+|Is POST         |yes |
+|**Parameter list**  |  |
+|dmail[parent_id] |id of parent DMail for reply |
+|dmail[to_name] |username to send the dmail to |
+|dmail[title] |topic |
+|dmail[body] |message body |
+
+Send a DMail. Untested.
+
+### dmail/mark_all_read
+
+| Information  |   |
+|---|---|
+|Login required  |yes |
+|Is POST         |no |
+|**Parameter list**  |  |
+|* none *|
+
+Mark all unread DMail as read. No need for a response here, so I didn't look at it.
+
+### dmail/show/ID
+
+| Information  |   |
+|---|---|
+|Login required  |yes |
+|Is POST         |no |
+|**Parameter list**  |  |
+|* none *|
+
+Used to mark this unread DMail as read. Only returns HTML, there is no actual API for this.
+
 FAVORITES
 -----
 
