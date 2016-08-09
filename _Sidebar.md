@@ -10,4 +10,4 @@ Pools: 0%
 
 Sets: 0%
 
-Post view: 90% Anything left?
+Post view: 90%<br>Anything left?
