@@ -1,5 +1,6 @@
 ##### This page is ment to give you an idea on what I was working on lately and what to expect in the next update.
 
-Yay - I picked it back up after a break, working a bit more on DMails, not much to be done since there is no proper API for that.
+Yay - DMails are now pretty much done... I probably won't add the possibility to reply.
+Next thing will be to work a bit more on the post show activity and memory management, as well as to allow the app to use the large heap.
 
-8th Aug
+9th Aug
