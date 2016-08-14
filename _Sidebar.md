@@ -1,13 +1,17 @@
 **Next Version:** 1
 
-Forum: 10%
+Forum: 10%<br>
+Waiting for the API to improve
 
-DMail: 100%
+DMail: 50%
+Waiting for the API to improve, before posting
 
-Blips: 0%
+Blips: 50%
+API wont let you post
 
-Pools: 0%
+Pools: 100%
+Good enough, preview not available
 
 Sets: 0%
 
-Post view: 90%<br>Anything left?
+Post view: 100%
