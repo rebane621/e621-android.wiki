@@ -96,3 +96,30 @@ Add the post with this id to your favorites
 |id |The id of the post |
 
 Remove a post from your favorites
+
+Blips
+-----
+
+### blip/index
+
+| Information  |   |
+|---|---|
+|Login required |no  |
+|Is POST        |no  | 
+|**Parameter list** |  |
+|page |The page of blips to display (optional, 1) |
+
+Returns a hardcoded ammount of 50 blips per page, sorted by most recent
+
+### blip/create
+
+| Information  |   |
+|---|---|
+|Login required |yes |
+|Is POST        |yes | 
+|**Parameter list** |  |
+|authenticity_token |this is NOT the auth token from the login API, so you can't post blips atm |
+|blip[response]     |guess: the parent blips ID |
+|blip[body]         |message body (up to 255 chars) |
+
+Sorry guys, would have really liked to implement this
