@@ -7,6 +7,6 @@ Ok, so the Drawer on the left has no more white bar at the top, forum and DMails
 Ok, blips are done as good as possible, but posting is blocked by a special key ([link](https://github.com/rebane621/e621-android/wiki/Undocumented-API-calls)).<br>
 Pools are done as well, but I currently can't (or rather wont) add preview thumbnails to the "bookshelf"-view (Pool list).<br>
 Also a lot of (indev-)bugs were fixed (stupid me)<br>
-ONLY THE SET LIST LEFT :D
+ONLY THE SET LIST LEFT :D - release: maybe today?
 
-13th Aug
+14th Aug
