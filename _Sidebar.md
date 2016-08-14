@@ -12,6 +12,7 @@ API wont let you post
 Pools: 100%
 Good enough, preview not available
 
-Sets: 0%
+Sets: 100%
+Same as pools, not searchable
 
 Post view: 100%
